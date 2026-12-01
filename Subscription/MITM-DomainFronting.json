@@ -6,7 +6,7 @@
             "donate2": "USDT (TRC20): TU5gKvKqcXPn8itp1DouBCwcqGHMemBm8o",
             "donate3": "TON (TON): UQAc-mZB3y7uxWHKiMmq0ORZEYgycWDWZ4V1k73HsXvTJx-i"
         },
-        "remarks": "MITM-DomainFronting-v24-fragA",
+        "remarks": "MITM-DomainFronting-v25-fragA",
         "version": {
             "min": "26.11.23"
         },
@@ -136,7 +136,8 @@
                     "security": "tls",
                     "tlsSettings": {
                         "alpn": [
-                            "http/1.1"
+                            "http/1.1",
+                            "h2"
                         ],
                         "certificates": [
                             {
@@ -1208,7 +1209,7 @@
             "donate2": "USDT (TRC20): TU5gKvKqcXPn8itp1DouBCwcqGHMemBm8o",
             "donate3": "TON (TON): UQAc-mZB3y7uxWHKiMmq0ORZEYgycWDWZ4V1k73HsXvTJx-i"
         },
-        "remarks": "MITM-DomainFronting-v24-fragB",
+        "remarks": "MITM-DomainFronting-v25-fragB",
         "version": {
             "min": "26.11.23"
         },
@@ -1338,7 +1339,8 @@
                     "security": "tls",
                     "tlsSettings": {
                         "alpn": [
-                            "http/1.1"
+                            "http/1.1",
+                            "h2"
                         ],
                         "certificates": [
                             {
@@ -2410,7 +2412,7 @@
             "donate2": "USDT (TRC20): TU5gKvKqcXPn8itp1DouBCwcqGHMemBm8o",
             "donate3": "TON (TON): UQAc-mZB3y7uxWHKiMmq0ORZEYgycWDWZ4V1k73HsXvTJx-i"
         },
-        "remarks": "MITM-DomainFronting-v24-oob",
+        "remarks": "MITM-DomainFronting-v25-oob",
         "version": {
             "min": "26.11.23"
         },
@@ -2540,7 +2542,8 @@
                     "security": "tls",
                     "tlsSettings": {
                         "alpn": [
-                            "http/1.1"
+                            "http/1.1",
+                            "h2"
                         ],
                         "certificates": [
                             {

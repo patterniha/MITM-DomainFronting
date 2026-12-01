@@ -7,7 +7,7 @@
   },
 
 
-  "remarks": "MITM-DomainFronting-v24-fragB",
+  "remarks": "MITM-DomainFronting-v25-fragB",
 
   "version": {
     "min": "26.11.23"
@@ -92,7 +92,7 @@
       "streamSettings": {
         "security": "tls",
         "tlsSettings": {
-          "alpn": ["http/1.1"],
+          "alpn": ["http/1.1", "h2"],
           "certificates": [
             {
               "usage": "issue",
@@ -116,7 +116,7 @@
       "streamSettings": {
         "security": "tls",
         "tlsSettings": {
-          "alpn": ["h2","http/1.1"],
+          "alpn": ["h2", "http/1.1"],
           "certificates": [
             {
               "usage": "issue",
