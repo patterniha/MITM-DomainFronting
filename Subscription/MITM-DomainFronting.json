@@ -6,7 +6,7 @@
             "donate2": "USDT (TRC20): TU5gKvKqcXPn8itp1DouBCwcqGHMemBm8o",
             "donate3": "TON (TON): UQAc-mZB3y7uxWHKiMmq0ORZEYgycWDWZ4V1k73HsXvTJx-i"
         },
-        "remarks": "MITM-DomainFronting-v25-fragA",
+        "remarks": "MITM-DomainFronting-v26-fragA",
         "version": {
             "min": "26.11.23"
         },
@@ -41,10 +41,10 @@
                     "2a06:98c1:3122::",
                     "2a06:98c1:3101::6812:202f",
                     "2a06:98c1:3123::",
-                    "188.114.99.0"
+                    "188.114.97.18"
                 ],
                 "x.redirect": [
-                    "188.114.99.0"
+                    "188.114.97.18"
                 ],
                 "fastly.redirect": [
                     "2a04:4e42:200::223",
@@ -1209,7 +1209,7 @@
             "donate2": "USDT (TRC20): TU5gKvKqcXPn8itp1DouBCwcqGHMemBm8o",
             "donate3": "TON (TON): UQAc-mZB3y7uxWHKiMmq0ORZEYgycWDWZ4V1k73HsXvTJx-i"
         },
-        "remarks": "MITM-DomainFronting-v25-fragB",
+        "remarks": "MITM-DomainFronting-v26-fragB",
         "version": {
             "min": "26.11.23"
         },
@@ -1244,10 +1244,10 @@
                     "2a06:98c1:3122::",
                     "2a06:98c1:3101::6812:202f",
                     "2a06:98c1:3123::",
-                    "188.114.99.0"
+                    "188.114.97.18"
                 ],
                 "x.redirect": [
-                    "188.114.99.0"
+                    "188.114.97.18"
                 ],
                 "fastly.redirect": [
                     "2a04:4e42:200::223",
@@ -2412,7 +2412,7 @@
             "donate2": "USDT (TRC20): TU5gKvKqcXPn8itp1DouBCwcqGHMemBm8o",
             "donate3": "TON (TON): UQAc-mZB3y7uxWHKiMmq0ORZEYgycWDWZ4V1k73HsXvTJx-i"
         },
-        "remarks": "MITM-DomainFronting-v25-oob",
+        "remarks": "MITM-DomainFronting-v26-oob",
         "version": {
             "min": "26.11.23"
         },
@@ -2447,10 +2447,10 @@
                     "2a06:98c1:3122::",
                     "2a06:98c1:3101::6812:202f",
                     "2a06:98c1:3123::",
-                    "188.114.99.0"
+                    "188.114.97.18"
                 ],
                 "x.redirect": [
-                    "188.114.99.0"
+                    "188.114.97.18"
                 ],
                 "fastly.redirect": [
                     "2a04:4e42:200::223",
